@@ -1,0 +1,18 @@
+// api/v1/service.proto
+syntax = "proto3";
+
+package testapi;
+
+option go_package = "github.com/oliviermatz/grpcurl-mode/gen/test-api;testapi";
+
+service GreeterService {
+  rpc SayHello (HelloRequest) returns (HelloResponse) {}
+}
+
+message HelloRequest {
+  string name = 1;
+}
+
+message HelloResponse {
+  string message = 1;
+}

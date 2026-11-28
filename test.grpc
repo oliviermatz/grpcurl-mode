@@ -1,0 +1,7 @@
+localhost:50051
+testapi.GreeterService/SayHello
+@proto test-server/test-api/service.proto
+
+{
+  "name": "Foobar"
+}
